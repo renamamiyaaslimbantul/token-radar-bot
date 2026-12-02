@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Token Launch Radar</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1>Token Launch Radar</h1>
+        <p id="meta-line" class="muted">Pre-token protocol valuation &amp; farm intelligence</p>
+      </div>
+    </div>
+    <div id="kpis" class="kpis"></div>
+  </header>
+
+  <section class="controls">
+    <input id="search" type="search" placeholder="Search protocol, slug, or chain..." />
+    <select id="cat-filter"><option value="">All Categories</option></select>
+    <select id="chain-filter"><option value="">All Chains</option></select>
+    <div class="tabs" id="scope-tabs">
+      <button data-scope="all" class="active">Pre-Token Radar</button>
+      <button data-scope="watchlist">Watchlist ($50M+)</button>
+      <button data-scope="early">Early (&lt;$50M)</button>
+      <button data-scope="live">Live-Token Peers</button>
+    </div>
+  </section>
+
+  <main class="layout">
+    <section class="board-wrap">
+      <table id="board-table">
+        <thead>
+          <tr>
+            <th data-sort="rank">#</th>
+            <th data-sort="name">Protocol</th>
+            <th data-sort="tvl_usd">TVL</th>
+            <th data-sort="change_7d">7d</th>
+            <th data-sort="implied_value_usd">Implied FDV</th>
+            <th data-sort="age_days">Age</th>
+            <th>Chains</th>
+          </tr>
+        </thead>
+        <tbody id="board-body"></tbody>
+      </table>
+    </section>
+
+    <aside id="detail-panel" class="detail"></aside>
+  </main>
+
+  <script src="../data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
