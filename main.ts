@@ -1,4 +1,4 @@
-// Token Launch Radar (Node 22, standard library only)
+// Token Launch Radar (Node 22, standard library only).
 // Scores pre-token protocols using category-peer Mcap/TVL multiples, 7d growth, maturity, and chain breadth.
 //
 // The program reads the sealed snapshot from /input/snapshot.json (or --input <file|dir>), scores every
